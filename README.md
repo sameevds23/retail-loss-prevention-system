@@ -41,3 +41,12 @@ streamlit run main.py
 ## Project Status
 
 Working prototype. Currently supports person detection, tracking and restricted-zone monitoring using uploaded videos.
+
+
+## Project Demonstration - working of the dashbaord
+
+### Demo 1
+
+
+
+### Demo 2
